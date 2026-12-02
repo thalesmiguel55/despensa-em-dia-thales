@@ -30,7 +30,7 @@ export class DespensaService {
   private salvar(lista: Alimento[]) {
     this.registros.set(lista);
     try {
-      // Ao clicar em “Aproveitei”, o peso continua no registro e a marcação muda.
+      // Quando marco que aproveitei um alimento, o navegador salva a lista com essa mudança.
       // JSON.stringify converte a lista inteira em texto para o localStorage guardar essa mudança.
       localStorage.setItem(this.chave, JSON.stringify(lista));
       this.aviso.set('');
@@ -40,7 +40,8 @@ export class DespensaService {
   }
   private carregar(): Alimento[] {
     try {
-      // Ao abrir a despensa de novo, getItem busca a lista na mesma chave usada para salvar.
+      // Quando abro o aplicativo de novo no mesmo navegador, ele carrega a lista do jeito que eu deixei.
+      // getItem procura a lista usando a mesma chave da gravação.
       // A primeira visita começa sem alimentos. Nas demais, JSON.parse recupera a lista do texto salvo.
       const texto = localStorage.getItem(this.chave);
       if (texto === null) return [];
