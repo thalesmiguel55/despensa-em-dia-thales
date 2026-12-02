@@ -1,0 +1,26 @@
+* { box-sizing: border-box }
+body { margin:0; font:16px/1.5 "Segoe UI",Arial,sans-serif; color:#20372d; background:#f7f6ed }
+nav { display:flex; justify-content:space-between; align-items:center; gap:15px; flex-wrap:wrap; padding:18px max(5vw,24px); background:#194538; color:white }
+nav a { color:inherit; text-decoration:none }
+nav div { display:flex; gap:20px }
+nav .ativa { border-bottom:2px solid #e7c15a }
+.marca,h1,h2,.numero { font-family:Georgia,serif }
+.marca { font-size:25px; font-weight:bold }
+main { max-width:1100px; margin:auto; padding:38px 24px 60px }
+h1 { font-size:clamp(38px,5vw,62px); letter-spacing:-2px; margin:0; line-height:1.15 }
+header p { margin:10px 0 30px; color:#4b6053 }
+h2 { font-size:24px; margin:0 0 16px }
+h2 span { font:14px Arial; display:inline-block; padding:3px 9px; background:#e5ebd8; border-radius:10px; vertical-align:middle }
+.grade { display:grid; grid-template-columns:minmax(240px,1fr) minmax(360px,1.8fr); gap:20px; align-items:start }
+.painel,.impacto { border:1px solid #d8ddce; border-radius:14px; background:#fffef9; padding:24px }
+form,label { display:grid; gap:6px } form { gap:15px } label { font-weight:600 }
+input,button { font:inherit; border:1px solid #aab7a5; border-radius:6px; padding:9px 12px } input { width:100%; background:white }
+button { cursor:pointer; background:#edf2e3; color:#204630 } button:disabled { opacity:.55; cursor:default }
+.principal,.impacto { background:#27533f; color:white } .principal { font-weight:600 }
+article { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:16px 0; border-top:1px solid #dfe3d6; flex-wrap:wrap; overflow-wrap:anywhere }
+article small { display:block; color:#4c6254 } .acoes { display:flex; gap:7px } .acoes button { font-size:14px }
+.remover { background:transparent; border-color:transparent; color:#795241 }
+.concluido strong::after { content:" · Aproveitado"; color:#486039; font-weight:normal; font-size:14px }
+.numero { font-size:64px; line-height:1.05 } .numero small { font-size:32px }
+.impacto p { margin-bottom:0 } .historico { margin-top:18px }
+@media(max-width:720px){.grade{grid-template-columns:1fr}main{padding:26px 16px}.painel{padding:18px}nav{padding:14px 16px}}
